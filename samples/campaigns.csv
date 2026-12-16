@@ -1,0 +1,181 @@
+date,channel,campaign,impressions,clicks,spend,conversions,revenue
+2026-11-01,Google Ads,search_brand,4223,235,2019.84,21,30233.66
+2026-11-01,Google Ads,search_generic,9429,257,7316.42,11,12702.52
+2026-11-01,Meta Ads,insta_reels_festive,26222,270,1717.8,4,4467.11
+2026-11-01,Meta Ads,fb_retargeting,7146,138,1061.1,6,7167.72
+2026-11-01,YouTube,preroll_awareness,31639,131,678.29,1,1084.97
+2026-11-01,Email,newsletter_weekly,3440,155,384.25,9,10833.97
+2026-11-02,Google Ads,search_brand,3382,220,2140.75,18,26169.62
+2026-11-02,Google Ads,search_generic,9977,299,8091.57,4,5899.2
+2026-11-02,Meta Ads,insta_reels_festive,21098,216,1351.68,3,2981.69
+2026-11-02,Meta Ads,fb_retargeting,7104,157,1149.08,10,12936.95
+2026-11-02,YouTube,preroll_awareness,29798,118,531.78,0,0.0
+2026-11-02,Email,newsletter_weekly,3486,179,453.94,4,4533.0
+2026-11-03,Google Ads,search_brand,3921,220,1924.18,20,27289.63
+2026-11-03,Google Ads,search_generic,9726,238,6712.73,7,9828.48
+2026-11-03,Meta Ads,insta_reels_festive,29996,411,2457.85,4,4491.61
+2026-11-03,Meta Ads,fb_retargeting,8138,176,1186.76,13,17038.35
+2026-11-03,YouTube,preroll_awareness,26982,102,527.98,1,1141.15
+2026-11-03,Email,newsletter_weekly,2943,117,287.4,3,3949.58
+2026-11-04,Google Ads,search_brand,4769,264,2456.28,25,38364.76
+2026-11-04,Google Ads,search_generic,7854,230,6136.7,6,8063.9
+2026-11-04,Meta Ads,insta_reels_festive,22597,275,1693.53,7,7825.94
+2026-11-04,Meta Ads,fb_retargeting,5792,114,765.39,4,4306.6
+2026-11-04,YouTube,preroll_awareness,28267,100,486.71,0,0.0
+2026-11-04,Email,newsletter_weekly,3027,126,313.93,8,10342.4
+2026-11-05,Google Ads,search_brand,3305,242,2389.54,18,26957.25
+2026-11-05,Google Ads,search_generic,9085,275,7150.67,6,6827.5
+2026-11-05,Meta Ads,insta_reels_festive,21450,290,1754.61,6,6950.17
+2026-11-05,Meta Ads,fb_retargeting,6511,155,1047.27,8,8896.08
+2026-11-05,YouTube,preroll_awareness,28160,110,565.92,0,0.0
+2026-11-05,Email,newsletter_weekly,3564,156,420.92,7,7686.84
+2026-11-06,Google Ads,search_brand,3506,212,2061.27,17,23566.49
+2026-11-06,Google Ads,search_generic,10573,298,8534.95,4,5240.58
+2026-11-06,Meta Ads,insta_reels_festive,25707,300,1784.97,7,6740.84
+2026-11-06,Meta Ads,fb_retargeting,6481,163,1064.4,8,10437.75
+2026-11-06,YouTube,preroll_awareness,34391,146,740.51,3,2872.17
+2026-11-06,Email,newsletter_weekly,2612,126,327.41,6,6828.9
+2026-11-07,Google Ads,search_brand,3507,200,1834.26,23,28812.06
+2026-11-07,Google Ads,search_generic,8631,221,6496.33,6,7884.66
+2026-11-07,Meta Ads,insta_reels_festive,29905,396,2404.87,9,9417.11
+2026-11-07,Meta Ads,fb_retargeting,7498,189,1391.19,9,12588.42
+2026-11-07,YouTube,preroll_awareness,26048,118,576.97,0,0.0
+2026-11-07,Email,newsletter_weekly,2874,121,298.16,6,7642.07
+2026-11-08,Google Ads,search_brand,4680,265,2407.22,26,34998.79
+2026-11-08,Google Ads,search_generic,9725,285,7299.74,8,10120.41
+2026-11-08,Meta Ads,insta_reels_festive,23522,285,1861.08,5,6163.76
+2026-11-08,Meta Ads,fb_retargeting,6632,163,1252.72,7,9777.35
+2026-11-08,YouTube,preroll_awareness,33294,147,794.12,1,998.59
+2026-11-08,Email,newsletter_weekly,2668,126,337.19,6,6737.95
+2026-11-09,Google Ads,search_brand,3521,205,1960.81,28,41802.45
+2026-11-09,Google Ads,search_generic,9640,298,9074.89,7,9737.62
+2026-11-09,Meta Ads,insta_reels_festive,22825,249,1740.17,6,7328.82
+2026-11-09,Meta Ads,fb_retargeting,7236,149,1068.97,11,12167.08
+2026-11-09,YouTube,preroll_awareness,25086,107,501.37,0,0.0
+2026-11-09,Email,newsletter_weekly,2771,134,355.2,6,7903.23
+2026-11-10,Google Ads,search_brand,4535,315,2848.36,20,25396.12
+2026-11-10,Google Ads,search_generic,10190,247,7473.61,9,13231.42
+2026-11-10,Meta Ads,insta_reels_festive,22172,254,1531.24,4,4716.34
+2026-11-10,Meta Ads,fb_retargeting,8244,162,1121.16,4,5105.16
+2026-11-10,YouTube,preroll_awareness,24986,114,563.45,0,0.0
+2026-11-10,Email,newsletter_weekly,3235,129,312.39,8,10895.9
+2026-11-11,Google Ads,search_brand,4627,319,2625.8,21,28341.75
+2026-11-11,Google Ads,search_generic,7329,215,6257.01,10,13400.14
+2026-11-11,Meta Ads,insta_reels_festive,28909,394,2441.15,8,8051.71
+2026-11-11,Meta Ads,fb_retargeting,6749,126,816.45,9,11637.77
+2026-11-11,YouTube,preroll_awareness,33485,149,766.76,0,0.0
+2026-11-11,Email,newsletter_weekly,2686,113,287.0,4,4304.51
+2026-11-12,Google Ads,search_brand,3411,245,2352.42,26,40023.28
+2026-11-12,Google Ads,search_generic,8224,200,5718.91,4,5894.11
+2026-11-12,Meta Ads,insta_reels_festive,27253,367,2442.92,7,8470.66
+2026-11-12,Meta Ads,fb_retargeting,6045,128,837.11,12,14706.1
+2026-11-12,YouTube,preroll_awareness,24315,100,450.28,0,0.0
+2026-11-12,Email,newsletter_weekly,2735,115,291.85,4,4212.8
+2026-11-13,Google Ads,search_brand,4694,322,3105.08,28,39357.48
+2026-11-13,Google Ads,search_generic,10494,256,7646.76,9,11441.14
+2026-11-13,Meta Ads,insta_reels_festive,28515,295,2093.83,4,4139.68
+2026-11-13,Meta Ads,fb_retargeting,6938,159,1165.29,10,10724.92
+2026-11-13,YouTube,preroll_awareness,34937,152,768.18,0,0.0
+2026-11-13,Email,newsletter_weekly,2514,127,345.22,6,8021.52
+2026-11-14,Google Ads,search_brand,3419,206,1846.41,20,27786.52
+2026-11-14,Google Ads,search_generic,9058,245,7149.45,7,8745.26
+2026-11-14,Meta Ads,insta_reels_festive,28155,382,2707.71,13,16058.29
+2026-11-14,Meta Ads,fb_retargeting,8275,208,1408.48,17,19387.59
+2026-11-14,YouTube,preroll_awareness,24608,111,576.74,0,0.0
+2026-11-14,Email,newsletter_weekly,3040,136,373.07,1,1175.86
+2026-11-15,Google Ads,search_brand,4649,329,2818.73,31,49426.78
+2026-11-15,Google Ads,search_generic,8788,217,6240.04,3,4193.56
+2026-11-15,Meta Ads,insta_reels_festive,23151,311,1842.26,7,7790.65
+2026-11-15,Meta Ads,fb_retargeting,6141,130,977.88,5,6203.46
+2026-11-15,YouTube,preroll_awareness,33177,129,656.64,1,962.27
+2026-11-15,Email,newsletter_weekly,2761,107,248.33,3,3194.8
+2026-11-16,Google Ads,search_brand,3548,201,1913.02,17,21705.01
+2026-11-16,Google Ads,search_generic,7450,198,5762.61,5,6450.61
+2026-11-16,Meta Ads,insta_reels_festive,27444,377,2629.66,11,11417.77
+2026-11-16,Meta Ads,fb_retargeting,7631,191,1284.98,10,12717.92
+2026-11-16,YouTube,preroll_awareness,32111,141,708.18,0,0.0
+2026-11-16,Email,newsletter_weekly,2991,146,338.28,9,9712.6
+2026-11-17,Google Ads,search_brand,4447,259,2509.57,22,28530.4
+2026-11-17,Google Ads,search_generic,10072,266,8091.17,7,7972.86
+2026-11-17,Meta Ads,insta_reels_festive,23727,286,1899.5,12,13204.88
+2026-11-17,Meta Ads,fb_retargeting,5821,129,892.09,7,7916.96
+2026-11-17,YouTube,preroll_awareness,28042,103,522.23,1,954.13
+2026-11-17,Email,newsletter_weekly,2721,118,322.82,13,15494.27
+2026-11-18,Google Ads,search_brand,3636,251,2166.95,25,31980.39
+2026-11-18,Google Ads,search_generic,8268,242,6917.82,8,9288.41
+2026-11-18,Meta Ads,insta_reels_festive,28480,311,2033.34,6,6893.39
+2026-11-18,Meta Ads,fb_retargeting,6503,123,843.88,6,6439.51
+2026-11-18,YouTube,preroll_awareness,25818,117,600.73,2,2010.24
+2026-11-18,Email,newsletter_weekly,3107,132,301.19,15,18918.11
+2026-11-19,Google Ads,search_brand,4200,303,2586.56,25,32409.34
+2026-11-19,Google Ads,search_generic,8439,212,5726.07,9,10187.58
+2026-11-19,Meta Ads,insta_reels_festive,25877,315,1900.09,6,5622.38
+2026-11-19,Meta Ads,fb_retargeting,8149,204,1491.7,13,15474.74
+2026-11-19,YouTube,preroll_awareness,25891,113,528.7,0,0.0
+2026-11-19,Email,newsletter_weekly,3294,130,297.0,9,10666.72
+2026-11-20,Google Ads,search_brand,4315,259,2311.42,23,34696.99
+2026-11-20,Google Ads,search_generic,9241,274,7590.43,11,12586.36
+2026-11-20,Meta Ads,insta_reels_festive,23105,248,1482.57,1,1199.82
+2026-11-20,Meta Ads,fb_retargeting,7534,161,1041.47,8,9902.37
+2026-11-20,YouTube,preroll_awareness,27839,122,565.38,1,854.92
+2026-11-20,Email,newsletter_weekly,3240,143,382.76,8,9392.66
+2026-11-21,Google Ads,search_brand,4280,310,2727.57,36,48622.57
+2026-11-21,Google Ads,search_generic,9506,281,7227.99,6,7224.45
+2026-11-21,Meta Ads,insta_reels_festive,26549,275,1638.36,3,3617.07
+2026-11-21,Meta Ads,fb_retargeting,7709,175,1120.73,6,8546.83
+2026-11-21,YouTube,preroll_awareness,32631,140,720.32,0,0.0
+2026-11-21,Email,newsletter_weekly,2764,138,340.78,3,3438.07
+2026-11-22,Google Ads,search_brand,3697,214,2042.39,16,24650.65
+2026-11-22,Google Ads,search_generic,9408,269,7928.03,6,8500.24
+2026-11-22,Meta Ads,insta_reels_festive,28958,363,2305.64,9,9164.41
+2026-11-22,Meta Ads,fb_retargeting,5794,108,778.62,2,2471.88
+2026-11-22,YouTube,preroll_awareness,25503,113,522.22,0,0.0
+2026-11-22,Email,newsletter_weekly,2908,118,319.37,4,4228.91
+2026-11-23,Google Ads,search_brand,3783,249,2344.21,22,30870.11
+2026-11-23,Google Ads,search_generic,9279,261,7479.63,7,8579.49
+2026-11-23,Meta Ads,insta_reels_festive,20331,239,1545.93,7,8281.18
+2026-11-23,Meta Ads,fb_retargeting,7676,182,1321.58,9,10840.84
+2026-11-23,YouTube,preroll_awareness,25575,90,462.21,0,0.0
+2026-11-23,Email,newsletter_weekly,3242,158,370.21,9,12089.44
+2026-11-24,Google Ads,search_brand,3765,244,2226.02,23,36190.27
+2026-11-24,Google Ads,search_generic,8187,198,5456.25,6,8260.28
+2026-11-24,Meta Ads,insta_reels_festive,28425,361,2277.85,8,9396.19
+2026-11-24,Meta Ads,fb_retargeting,5971,150,989.81,10,12276.8
+2026-11-24,YouTube,preroll_awareness,30589,106,558.73,3,3016.79
+2026-11-24,Email,newsletter_weekly,2527,126,285.46,5,6686.65
+2026-11-25,Google Ads,search_brand,4326,292,2665.17,29,38235.75
+2026-11-25,Google Ads,search_generic,9748,257,7817.12,8,10775.8
+2026-11-25,Meta Ads,insta_reels_festive,24689,310,2116.93,7,6926.46
+2026-11-25,Meta Ads,fb_retargeting,6288,152,1042.62,7,9857.81
+2026-11-25,YouTube,preroll_awareness,34145,120,591.16,1,1034.48
+2026-11-25,Email,newsletter_weekly,3033,127,345.38,4,4389.36
+2026-11-26,Google Ads,search_brand,3862,230,2056.29,29,45016.57
+2026-11-26,Google Ads,search_generic,10513,305,8651.7,7,9486.3
+2026-11-26,Meta Ads,insta_reels_festive,22141,238,1654.52,4,4390.82
+2026-11-26,Meta Ads,fb_retargeting,8168,168,1167.05,8,9708.25
+2026-11-26,YouTube,preroll_awareness,35687,123,606.63,0,0.0
+2026-11-26,Email,newsletter_weekly,3354,144,358.88,9,9974.0
+2026-11-27,Google Ads,search_brand,3595,255,2488.85,20,25160.26
+2026-11-27,Google Ads,search_generic,8916,260,7540.87,10,11154.77
+2026-11-27,Meta Ads,insta_reels_festive,27804,329,2141.04,4,4050.22
+2026-11-27,Meta Ads,fb_retargeting,7400,153,1166.19,12,13731.21
+2026-11-27,YouTube,preroll_awareness,24171,99,534.55,0,0.0
+2026-11-27,Email,newsletter_weekly,3128,135,309.62,2,2153.58
+2026-11-28,Google Ads,search_brand,4688,261,2295.23,25,34650.36
+2026-11-28,Google Ads,search_generic,10074,250,6513.6,4,5181.81
+2026-11-28,Meta Ads,insta_reels_festive,22466,297,2091.64,5,5511.96
+2026-11-28,Meta Ads,fb_retargeting,6177,134,865.15,5,6450.61
+2026-11-28,YouTube,preroll_awareness,24808,88,479.49,0,0.0
+2026-11-28,Email,newsletter_weekly,3017,146,329.44,4,5017.69
+2026-11-29,Google Ads,search_brand,4385,307,3016.79,34,51120.79
+2026-11-29,Google Ads,search_generic,10439,281,8164.07,9,12910.05
+2026-11-29,Meta Ads,insta_reels_festive,28729,349,2096.18,5,5988.56
+2026-11-29,Meta Ads,fb_retargeting,7540,165,1067.31,12,15393.21
+2026-11-29,YouTube,preroll_awareness,33063,139,675.99,1,956.19
+2026-11-29,Email,newsletter_weekly,3258,162,425.98,8,9197.04
+2026-11-30,Google Ads,search_brand,4422,285,2703.49,18,28295.81
+2026-11-30,Google Ads,search_generic,7589,193,5570.48,9,10001.42
+2026-11-30,Meta Ads,insta_reels_festive,25326,325,2035.22,7,7349.54
+2026-11-30,Meta Ads,fb_retargeting,7548,185,1379.02,11,12270.62
+2026-11-30,YouTube,preroll_awareness,29774,101,495.1,0,0.0
+2026-11-30,Email,newsletter_weekly,3462,174,440.51,8,8421.03
