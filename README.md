@@ -4,7 +4,7 @@ A small toolkit for digital marketers: build clean UTM links, then turn a campai
 
 Plain Python, no outside packages.
 
-![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/dependencies-none-lightgrey)
 
 ## Why
 
